@@ -4,29 +4,30 @@ import { privateKeyToAccount } from 'viem/accounts'
 // "Relay Account" that will be responsible for executing the EIP-7702 Contract Write, for example account[0] from Anvil
 export const relay = privateKeyToAccount('0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80')
 
-// local customiezed fork chain (Chain ID = 1)
-const anvilFork = {
-    id: 1,
-    name: 'Anvil Mainnet Fork',
-    network: 'anvil',
+console.log('Relay address:', relay.address)
+
+const neoX = {
+    id: 2312251829,
+    name: 'NeoX',
+    network: 'localhost',
     nativeCurrency: {
       decimals: 18,
-      name: 'Ether',
-      symbol: 'ETH',
+      name: 'GAS',
+      symbol: 'GAS',
     },
     rpcUrls: {
-      default: { http: ['http://127.0.0.1:8545'] },
+      default: { http: ['http://127.0.0.1:8562'] },
     },
   }
   
 export const walletClient = createWalletClient({
   account: relay,
-  chain: anvilFork,
-  transport: http('http://127.0.0.1:8545'),
+  chain: neoX,
+  transport: http('http://127.0.0.1:8562'),
 })
 
 // query state/event
 export const publicClient = createPublicClient({
-    chain: anvilFork,
-    transport: http('http://127.0.0.1:8545'),
+    chain: neoX,
+    transport: http('http://127.0.0.1:8562'),
   })

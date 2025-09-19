@@ -20,5 +20,5 @@ export const abi = [
       "anonymous": false
     }
   ]
-// Deployed EIP-7702 Contract Address on Anvil Mainnet Fork
-  export const contractAddress = '0xD946246695A9259F3B33a78629026F61B3Ab40aF'
+// Deployed EIP-7702 Contract Address on NeoX local vm
+  export const contractAddress = '0x3E6573f43DbeEAB683086C215322Ce4274512739'

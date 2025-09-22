@@ -9,25 +9,25 @@ console.log('Relay address:', relay.address)
 const neoX = {
     id: 2312251829,
     name: 'NeoX',
-    network: 'localhost',
+    network: 'neoxtestpc',
     nativeCurrency: {
       decimals: 18,
       name: 'GAS',
       symbol: 'GAS',
     },
     rpcUrls: {
-      default: { http: ['http://127.0.0.1:8562'] },
+      default: { http: ['http://34.58.178.77:8562'] },
     },
   }
   
 export const walletClient = createWalletClient({
   account: relay,
   chain: neoX,
-  transport: http('http://127.0.0.1:8562'),
+  transport: http('http://34.58.178.77:8562'),
 })
 
 // query state/event
 export const publicClient = createPublicClient({
     chain: neoX,
-    transport: http('http://127.0.0.1:8562'),
+    transport: http('http://34.58.178.77:8562'),
   })

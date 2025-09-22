@@ -20,5 +20,5 @@ export const abi = [
       "anonymous": false
     }
   ]
-// Deployed EIP-7702 Contract Address on NeoX local vm
-  export const contractAddress = '0x3E6573f43DbeEAB683086C215322Ce4274512739'
+// Deployed EIP-7702 Contract Address on NeoX local network
+  export const contractAddress = '0xBc885C058F60056036ca865C066719B496fF609b'

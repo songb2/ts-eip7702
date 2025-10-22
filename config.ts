@@ -16,18 +16,18 @@ const neoX = {
       symbol: 'GAS',
     },
     rpcUrls: {
-      default: { http: ['http://34.58.178.77:8562'] },
+      default: { http: ['http://34.58.178.77:8569'] },
     },
   }
   
 export const walletClient = createWalletClient({
   account: relay,
   chain: neoX,
-  transport: http('http://34.58.178.77:8562'),
+  transport: http('http://34.58.178.77:8569'),
 })
 
 // query state/event
 export const publicClient = createPublicClient({
     chain: neoX,
-    transport: http('http://34.58.178.77:8562'),
+    transport: http('http://34.58.178.77:8569'),
   })

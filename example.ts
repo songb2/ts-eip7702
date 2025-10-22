@@ -28,7 +28,7 @@ async function main() {
   console.log('Initialize Tx hash:', initTxHash)
 
   // Wait for transaction receipt
-  const initReceipt = await publicClient.waitForTransactionReceipt({ hash: initTxHash })
+  const initReceipt = await publicClient.waitForTransactionReceipt({ hash: initTxHash , timeout: 600000})
   console.log('Initialize Tx receipt:', initReceipt)
 
   // Fetch and decode logs
@@ -60,7 +60,7 @@ async function main() {
   console.log('Ping Tx hash:', pingTxHash)
 
   // Wait for ping transaction receipt
-  const pingReceipt = await publicClient.waitForTransactionReceipt({ hash: pingTxHash })
+  const pingReceipt = await publicClient.waitForTransactionReceipt({ hash: pingTxHash, timeout: 600000 })
 
   // Fetch and decode ping logs
   const pingLogs = await publicClient.getLogs({

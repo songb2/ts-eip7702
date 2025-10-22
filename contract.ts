@@ -21,4 +21,4 @@ export const abi = [
     }
   ]
 // Deployed EIP-7702 Contract Address on NeoX local network
-  export const contractAddress = '0xBc885C058F60056036ca865C066719B496fF609b'
+  export const contractAddress = '0x996Ec4fEc1DCb3344836c72bE6Eec831c602Ce66'
